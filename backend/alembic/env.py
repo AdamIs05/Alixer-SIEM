@@ -1,0 +1,14 @@
+from alembic import context
+from sqlalchemy import create_engine
+from app.core.config import get_settings
+from app.core.database import Base
+import app.models  # noqa
+
+def run():
+    engine = create_engine(get_settings().database_url)
+    with engine.connect() as conn:
+        context.configure(connection=conn, target_metadata=Base.metadata)
+        with context.begin_transaction():
+            context.run_migrations()
+
+run()

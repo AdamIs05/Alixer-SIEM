@@ -1,0 +1,36 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env: {POSTGRES_USER: alixer, POSTGRES_PASSWORD: ci, POSTGRES_DB: alixer}
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U alixer" --health-interval 5s --health-retries 10
+    defaults: {run: {working-directory: backend}}
+    env:
+      ALIXER_SECRET_KEY: ci-secret-key-ci-secret-key-0123456789
+      ALIXER_DATABASE_URL: postgresql+psycopg://alixer:ci@localhost:5432/alixer
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt ruff
+      - run: ruff check .
+      - run: alembic upgrade head          # migrations apply to a real PostgreSQL
+      - run: pytest -q                      # SQLite
+      - run: pytest -q                      # PostgreSQL
+        env: {TEST_PG_URL: "postgresql+psycopg://alixer:ci@localhost:5432/alixer"}
+  frontend:
+    runs-on: ubuntu-latest
+    defaults: {run: {working-directory: frontend}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: "20"}
+      - run: npm ci
+      - run: npm test
+      - run: npm run build

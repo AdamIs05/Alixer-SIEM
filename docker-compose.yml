@@ -1,0 +1,46 @@
+x-backend: &backend
+  build: ./backend
+  environment: &env
+    ALIXER_DATABASE_URL: postgresql+psycopg://alixer:${POSTGRES_PASSWORD}@db:5432/alixer
+    ALIXER_SECRET_KEY: ${ALIXER_SECRET_KEY:?set in .env}
+    ALIXER_ADMIN_PASSWORD: ${ALIXER_ADMIN_PASSWORD:?set in .env}
+    ALIXER_COOKIE_SECURE: ${ALIXER_COOKIE_SECURE:-false}
+    ALIXER_SAMPLE_DIR: /sample-data
+    ALIXER_SYSLOG_BIND: 0.0.0.0
+  volumes: ["./sample-data:/sample-data:ro"]
+  cap_drop: [ALL]                       # least privilege: no Linux capabilities
+  security_opt: ["no-new-privileges:true"]
+
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: alixer
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set in .env}
+      POSTGRES_DB: alixer
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck: {test: ["CMD-SHELL", "pg_isready -U alixer"], interval: 5s, retries: 10}
+    # not published to the host by design
+  backend:
+    <<: *backend
+    depends_on: {db: {condition: service_healthy}}
+    ports: ["8000:8000"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://localhost:8000/api/v1/health')"]
+      interval: 5s
+      retries: 20
+  worker:
+    <<: *backend
+    command: ["python", "-m", "app.workers.worker"]
+    depends_on: {backend: {condition: service_healthy}}
+  syslog:
+    <<: *backend
+    command: ["python", "-m", "app.workers.syslog_listener"]
+    depends_on: {backend: {condition: service_healthy}}
+    ports: ["5514:5514/udp", "5514:5514/tcp"]   # map host 514 -> 5514 if you need the standard port
+  frontend:
+    build: ./frontend
+    depends_on: [backend]
+    ports: ["5173:5173"]
+volumes:
+  pgdata:

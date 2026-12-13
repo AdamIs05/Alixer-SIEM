@@ -1,0 +1,100 @@
+2026-12-09T09:00:00Z host=fw01 action=allow proto=tcp src=10.0.0.20 dst=192.0.2.10 dpt=443 bytes=1000
+2026-12-09T09:01:00Z host=fw01 action=allow proto=tcp src=10.0.0.21 dst=192.0.2.10 dpt=443 bytes=1037
+2026-12-09T09:02:00Z host=fw01 action=allow proto=tcp src=10.0.0.22 dst=192.0.2.10 dpt=443 bytes=1074
+2026-12-09T09:03:00Z host=fw01 action=allow proto=tcp src=10.0.0.23 dst=192.0.2.10 dpt=443 bytes=1111
+2026-12-09T09:04:00Z host=fw01 action=allow proto=tcp src=10.0.0.24 dst=192.0.2.10 dpt=443 bytes=1148
+2026-12-09T09:05:00Z host=fw01 action=allow proto=tcp src=10.0.0.20 dst=192.0.2.10 dpt=443 bytes=1185
+2026-12-09T09:06:00Z host=fw01 action=allow proto=tcp src=10.0.0.21 dst=192.0.2.10 dpt=443 bytes=1222
+2026-12-09T09:07:00Z host=fw01 action=allow proto=tcp src=10.0.0.22 dst=192.0.2.10 dpt=443 bytes=1259
+2026-12-09T09:08:00Z host=fw01 action=allow proto=tcp src=10.0.0.23 dst=192.0.2.10 dpt=443 bytes=1296
+2026-12-09T09:09:00Z host=fw01 action=allow proto=tcp src=10.0.0.24 dst=192.0.2.10 dpt=443 bytes=1333
+2026-12-09T09:10:00Z host=fw01 action=allow proto=tcp src=10.0.0.20 dst=192.0.2.10 dpt=443 bytes=1370
+2026-12-09T09:11:00Z host=fw01 action=allow proto=tcp src=10.0.0.21 dst=192.0.2.10 dpt=443 bytes=1407
+2026-12-09T09:12:00Z host=fw01 action=allow proto=tcp src=10.0.0.22 dst=192.0.2.10 dpt=443 bytes=1444
+2026-12-09T09:13:00Z host=fw01 action=allow proto=tcp src=10.0.0.23 dst=192.0.2.10 dpt=443 bytes=1481
+2026-12-09T09:14:00Z host=fw01 action=allow proto=tcp src=10.0.0.24 dst=192.0.2.10 dpt=443 bytes=1518
+2026-12-09T09:15:00Z host=fw01 action=allow proto=tcp src=10.0.0.20 dst=192.0.2.10 dpt=443 bytes=1555
+2026-12-09T09:16:00Z host=fw01 action=allow proto=tcp src=10.0.0.21 dst=192.0.2.10 dpt=443 bytes=1592
+2026-12-09T09:17:00Z host=fw01 action=allow proto=tcp src=10.0.0.22 dst=192.0.2.10 dpt=443 bytes=1629
+2026-12-09T09:18:00Z host=fw01 action=allow proto=tcp src=10.0.0.23 dst=192.0.2.10 dpt=443 bytes=1666
+2026-12-09T09:19:00Z host=fw01 action=allow proto=tcp src=10.0.0.24 dst=192.0.2.10 dpt=443 bytes=1703
+2026-12-09T12:00:00Z host=fw01 action=deny proto=tcp src=192.0.2.99 dst=10.0.0.5 dpt=1000
+2026-12-09T12:00:01Z host=fw01 action=deny proto=tcp src=192.0.2.99 dst=10.0.0.5 dpt=1007
+2026-12-09T12:00:02Z host=fw01 action=deny proto=tcp src=192.0.2.99 dst=10.0.0.5 dpt=1014
+2026-12-09T12:00:03Z host=fw01 action=deny proto=tcp src=192.0.2.99 dst=10.0.0.5 dpt=1021
+2026-12-09T12:00:04Z host=fw01 action=deny proto=tcp src=192.0.2.99 dst=10.0.0.5 dpt=1028
+2026-12-09T12:00:05Z host=fw01 action=deny proto=tcp src=192.0.2.99 dst=10.0.0.5 dpt=1035
+2026-12-09T12:00:06Z host=fw01 action=deny proto=tcp src=192.0.2.99 dst=10.0.0.5 dpt=1042
+2026-12-09T12:00:07Z host=fw01 action=deny proto=tcp src=192.0.2.99 dst=10.0.0.5 dpt=1049
+2026-12-09T12:00:08Z host=fw01 action=deny proto=tcp src=192.0.2.99 dst=10.0.0.5 dpt=1056
+2026-12-09T12:00:09Z host=fw01 action=deny proto=tcp src=192.0.2.99 dst=10.0.0.5 dpt=1063
+2026-12-09T12:00:10Z host=fw01 action=deny proto=tcp src=192.0.2.99 dst=10.0.0.5 dpt=1070
+2026-12-09T12:00:11Z host=fw01 action=deny proto=tcp src=192.0.2.99 dst=10.0.0.5 dpt=1077
+2026-12-09T12:00:12Z host=fw01 action=deny proto=tcp src=192.0.2.99 dst=10.0.0.5 dpt=1084
+2026-12-09T12:00:13Z host=fw01 action=deny proto=tcp src=192.0.2.99 dst=10.0.0.5 dpt=1091
+2026-12-09T12:00:14Z host=fw01 action=deny proto=tcp src=192.0.2.99 dst=10.0.0.5 dpt=1098
+2026-12-09T12:00:15Z host=fw01 action=deny proto=tcp src=192.0.2.99 dst=10.0.0.5 dpt=1105
+2026-12-09T12:00:16Z host=fw01 action=deny proto=tcp src=192.0.2.99 dst=10.0.0.5 dpt=1112
+2026-12-09T12:00:17Z host=fw01 action=deny proto=tcp src=192.0.2.99 dst=10.0.0.5 dpt=1119
+2026-12-09T12:00:18Z host=fw01 action=deny proto=tcp src=192.0.2.99 dst=10.0.0.5 dpt=1126
+2026-12-09T12:00:19Z host=fw01 action=deny proto=tcp src=192.0.2.99 dst=10.0.0.5 dpt=1133
+2026-12-09T13:00:00Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:01Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:02Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:03Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:04Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:05Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:06Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:07Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:08Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:09Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:10Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:11Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:12Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:13Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:14Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:15Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:16Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:17Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:18Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:19Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:20Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:21Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:22Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:23Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:24Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:25Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:26Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:27Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:28Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:29Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:30Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:31Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:32Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:33Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:34Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:35Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:36Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:37Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:38Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:39Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:40Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:41Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:42Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:43Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:44Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:45Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:46Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:47Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:48Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:49Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:50Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:51Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:52Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:53Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:54Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:55Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:56Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:57Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:58Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23
+2026-12-09T13:00:59Z host=fw01 action=deny proto=tcp src=192.0.2.88 dst=10.0.0.5 dpt=23

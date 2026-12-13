@@ -1,0 +1,28 @@
+Dec 09 09:00:12 server01 sshd[1001]: Accepted publickey for alice from 10.0.0.21 port 51012 ssh2
+Dec 09 09:05:40 server01 sudo: alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/apt update
+Dec 09 09:30:02 server01 CRON[2100]: pam_unix(cron:session): session opened for user root
+Dec 09 09:40:11 server01 sshd[1002]: Failed password for alice from 10.0.0.21 port 51100 ssh2
+Dec 09 09:40:19 server01 sshd[1003]: Accepted password for alice from 10.0.0.21 port 51101 ssh2
+Dec 09 10:15:00 server01 sshd[3000]: Failed password for root from 203.0.113.50 port 40000 ssh2
+Dec 09 10:15:10 server01 sshd[3001]: Failed password for admin from 203.0.113.50 port 40001 ssh2
+Dec 09 10:15:20 server01 sshd[3002]: Failed password for root from 203.0.113.50 port 40002 ssh2
+Dec 09 10:15:30 server01 sshd[3003]: Failed password for admin from 203.0.113.50 port 40003 ssh2
+Dec 09 10:15:40 server01 sshd[3004]: Failed password for root from 203.0.113.50 port 40004 ssh2
+Dec 09 10:15:50 server01 sshd[3005]: Failed password for admin from 203.0.113.50 port 40005 ssh2
+Dec 09 10:15:00 server01 sshd[3006]: Failed password for root from 203.0.113.50 port 40006 ssh2
+Dec 09 10:15:10 server01 sshd[3007]: Failed password for admin from 203.0.113.50 port 40007 ssh2
+Dec 09 10:15:20 server01 sshd[3008]: Failed password for root from 203.0.113.50 port 40008 ssh2
+Dec 09 10:15:30 server01 sshd[3009]: Failed password for admin from 203.0.113.50 port 40009 ssh2
+Dec 09 10:15:40 server01 sshd[3010]: Failed password for root from 203.0.113.50 port 40010 ssh2
+Dec 09 10:15:50 server01 sshd[3011]: Failed password for admin from 203.0.113.50 port 40011 ssh2
+Dec 09 10:17:30 server01 sshd[3100]: Accepted password for admin from 203.0.113.50 port 40100 ssh2
+Dec 09 10:18:05 server01 sudo: admin : TTY=pts/1 ; PWD=/home/admin ; USER=root ; COMMAND=/bin/bash
+Dec 09 10:19:00 server01 useradd[3200]: new user: name=backdoor, UID=1005, GID=1005, home=/home/backdoor
+Dec 09 10:19:30 server01 usermod[3201]: add 'backdoor' to group 'sudo'
+Dec 09 11:00:00 server01 sshd[4000]: Failed password for invalid user bob from 198.51.100.23 port 42000 ssh2
+Dec 09 11:00:05 server01 sshd[4001]: Failed password for invalid user carol from 198.51.100.23 port 42001 ssh2
+Dec 09 11:00:10 server01 sshd[4002]: Failed password for invalid user dave from 198.51.100.23 port 42002 ssh2
+Dec 09 11:00:15 server01 sshd[4003]: Failed password for invalid user erin from 198.51.100.23 port 42003 ssh2
+Dec 09 11:00:20 server01 sshd[4004]: Failed password for invalid user frank from 198.51.100.23 port 42004 ssh2
+Dec 09 11:00:25 server01 sshd[4005]: Failed password for invalid user gina from 198.51.100.23 port 42005 ssh2
+this line is deliberately malformed and should be quarantined
